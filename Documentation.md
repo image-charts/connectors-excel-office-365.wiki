@@ -1,7 +1,7 @@
 # Installation
 
 To use Image-Charts function on Excel web (Office 365), please follow these instructions:
-- Download our [manifest.xml](https://gitlab.com/image-charts/connectors-excel-office-365/-/raw/main/manifest.xml?inline=false), it will be used to tell Excel "these are our functions"
+- Download our [manifest.xml](https://teal-jalebi-8abbe6.netlify.app/manifest.xml), it will be used to tell Excel "these are our functions"
 - Open your Excel file on the web
 - In Excel, go to Insert > Office Add-ins > Upload My Add-in
 - Select the manifest.xml you downloaded
